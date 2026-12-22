@@ -42,8 +42,10 @@
     margin-bottom: 10px;
   }
 
+  /* Smaller portrait on desktop */
   .portrait-image {
-    flex: 0 1 360px;
+    flex: 0 0 auto;
+    width: 220px;          /* reduced size */
     max-width: 100%;
     height: auto;
     display: block;
@@ -64,7 +66,7 @@
     #entete { flex-direction: column; align-items: center; text-align: center; }
     .header-text { flex: 1 1 auto; }
     .logo-iasm { margin: 0 auto 10px; }
-    .portrait-image { flex: 1 1 auto; }
+    .portrait-image { width: 180px; }   /* slightly smaller on phones too */
   }
 </style>
 </head>
