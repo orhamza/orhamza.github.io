@@ -1,167 +1,193 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oussama Hamza (maths)</title>
 <style>
+  /* ---- Base responsive rules ---- */
+  * { box-sizing: border-box; }
 
-body
-{ background-color:#EAC117;
-}
+  body {
+    background-color: #EAC117;
+    margin: 0;
+    padding: 16px;
+    font-family: sans-serif;
+    line-height: 1.5;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* ---- Header: logo + text on left, photo on right ---- */
+  #entete {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .header-text {
+    flex: 1 1 400px;
+    min-width: 0;
+  }
+
+  .logo-iasm {
+    height: 40px;
+    width: auto;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .portrait-image {
+    flex: 0 1 360px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+  }
+
+  /* Headings */
+  h1 { font-size: clamp(1.3rem, 4vw, 2rem); margin-top: 0; }
+  h3 { font-size: clamp(1.1rem, 3vw, 1.5rem); }
+  h5 { font-size: clamp(0.9rem, 2.5vw, 1rem); }
+
+  /* Long links / text should wrap */
+  a, p, li { overflow-wrap: anywhere; }
+
+  /* Extra small screens: stack header vertically */
+  @media (max-width: 700px) {
+    body { padding: 10px; }
+    #entete { flex-direction: column; align-items: center; text-align: center; }
+    .header-text { flex: 1 1 auto; }
+    .logo-iasm { margin: 0 auto 10px; }
+    .portrait-image { flex: 1 1 auto; }
+  }
 </style>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <Title> Oussama Hamza (maths)</Title>
 </head>
 <body>
+
 <div id="entete">
-			<a href="https://im.hit.edu.cn/en/" target="_blank"><img alt="Logo IASM" src="logo2.svg" height="60" alt="" align=""></a>
-			<img src="azaeae(1)-compressed.jpg" height="700" alt="" align="right">
+  <div class="header-text">
+    <a href="https://im.hit.edu.cn/en/" target="_blank">
+      <img class="logo-iasm" alt="Logo IASM" src="logo2.svg">
+    </a>
+    <h1>Oussama Hamza (maths)</h1>
+    <p>I am an assistant researcher (postdoc) in <a href="https://im.hit.edu.cn/en/" target="_blank">the Institute for Advanced Studies in Mathematics (IASM) at Harbin Institute of Technology (HIT)</a>.</p>
+    <p>I completed my PhD thesis on <b>28 June 2024</b> at <a href="https://www.math.uwo.ca/" target="_blank">Western University</a>, under the supervision of <a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire</a> and <a href="https://www.math.uwo.ca/faculty/minac/" target="_blank">Jan Minac</a>. My work mostly deals with pro-p groups filtrations and associated graded Lie algebras. I am also interested in Arithmetic and Geometric applications.</p>
 
-		</div>
+    <p>
+      <b>Address:</b><br/>
+      Institute for Advanced Studies in Mathematics<br/>
+      Harbin Institute of Technology,<br/>
+      NO.92 West Da Zhi St.<br/>
+      Harbin, China
+    </p>
+    <p><b>Office:</b> 206-2, Mingde Building</p>
+    <p><b>Email:</b> ohamza3[at]uwo[dot]ca</p>
+  </div>
+  <img class="portrait-image" src="azaeae(1)-compressed.jpg" alt="Oussama Hamza">
+</div>
 
-
-<h1> Oussama Hamza (maths)</h1>
-    <p> I am an assistant researcher (postdoc) in <a href=https://im.hit.edu.cn/en/" target="_blank"> the Institute for Advanced Studies in Mathematics (IASM) at Harbin Institute of Technology (HIT)</a>. </p>
-    
-    <p>I completed my PhD thesis on <b>28 June 2024</b> at <a href="https://www.math.uwo.ca/" target="_blank"> Western University</a>, under the supervision of <a href="https://members.femto-st.fr/christian-maire/fr"target="_blank">Christian Maire </a> and <a href="https://www.math.uwo.ca/faculty/minac/"target="_blank">Jan Minac</a>. </a><BR> My work mostly deals with pro-p groups filtrations and associated graded Lie algebras. I am also interested in Arithmetic and Geometric applications.</p>
-
-<b> Address: </b> 
-<br/>Institute for Advanced Studies in Mathematics
-			<br/>Harbin Institute of Technology,
-			<br/> NO.92 West Da Zhi St.
-			<br/> Harbin, China
-
-<br/> <b> Office: </b> 206-2, Mingde Building
-
-<br/> <b> Email: </b> ohamza3[at]uwo[dot]ca <br> <br>
-<h3> (Pre)Publications </h3>
+<h3>(Pre)Publications</h3>
 <ul>
+  <li>with <a href="https://sites.google.com/view/simone-blumer/home" target="_blank">Simone Blumer</a> and Vladimir Gorchakov, <a href="Right angled groups, cohomology and absolute Galois groups, submitted version.pdf" target="_blank">Right angled groups, Cohomology, and absolute Galois groups</a><br>Submitted 2026, 23 pages.</li>
 
-<li> with  <a href="https://sites.google.com/view/simone-blumer/home"target="_blank">Simone Blumer </a> and Vladimir Gorchakov, <a href="Right angled groups, cohomology and absolute Galois groups, submitted version.pdf"target="_blank">Right angled groups, Cohomology, and absolute Galois groups</a><br>
-				Submitted 2026, 23 pages.</A> </li>
+  <li>with <a href="https://sites.google.com/campus.unimib.it/feuerpfeil/" target="_blank">Julian Feuerpfeil</a> and <a href="https://sites.google.com/view/donghyeoklimmath/donghyeok-lim" target="_blank">Donghyeok Lim</a>, <a href="Genus_problem submitted.pdf" target="_blank">Tame Galois Groups, Linking Numbers and Mildness</a><br>Submitted 2026, 22 pages.</li>
 
-<li> with  <a href="https://sites.google.com/campus.unimib.it/feuerpfeil/"target="_blank">Julian Feuerpfeil </a> and <a href="https://sites.google.com/view/donghyeoklimmath/donghyeok-lim"target="_blank">Donghyeok Lim,</a> <a href="Genus_problem submitted.pdf"target="_blank">Tame Galois Groups, Linking Numbers and Mildness</a><br>
-				Submitted 2026, 22 pages.</A> </li>
-	
-<li><a href="graph_products_koszul.pdf"target="_blank">Filtrations and cohomology on graph products</a><br>
-				Submitted 2026, 29 pages. </A> </li>
-	
-<li> with <a href="https://members.femto-st.fr/christian-maire/fr"target="_blank">Christian Maire</a>, <a href="https://www.math.uwo.ca/faculty/minac/index.html"target="_blank">J&agraven Min&agrave&ccaron;</a>, and <a href="https://sami.hust.edu.vn/hoc-tap/giang-vien/?name=tannd"target="_blank">Nguyen Duy Tân</a>, <a href="Delta-RAAG revision.pdf"target="_blank">Maximal 2-extensions of Pythagorean fields and Right Angled Artin Groups</a><br>
-				Submitted 2025, 30 pages. </A> </li>
+  <li><a href="graph_products_koszul.pdf" target="_blank">Filtrations and cohomology on graph products</a><br>Submitted 2026, 29 pages.</li>
 
-<li> with <a href="https://sites.google.com/view/donghyeoklimmath/donghyeok-lim"target="_blank">Donghyeok Lim </a> and <a href="https://members.femto-st.fr/christian-maire/fr"target="_blank">Christian Maire</a>, <a href="Massey_ramification_LMO_4aout2025.pdf"target="_blank">Massey products and unipotent extensions with restricted ramification</a><br>
-				Accepted by <b> Proceedings of the Fields Institute "Workshop on Galois Cohomology and Massey Products : A conference in honour of Jan Minac’s 71st birthday".</b> </li>
+  <li>with <a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire</a>, <a href="https://www.math.uwo.ca/faculty/minac/index.html" target="_blank">J&agraven Min&agrave&ccaron;</a>, and <a href="https://sami.hust.edu.vn/hoc-tap/giang-vien/?name=tannd" target="_blank">Nguyen Duy Tân</a>, <a href="Delta-RAAG revision.pdf" target="_blank">Maximal 2-extensions of Pythagorean fields and Right Angled Artin Groups</a><br>Submitted 2025, 30 pages.</li>
 
-<li><a href="given_algebra_and_cohomology_published_version.pdf"target="_blank">On extensions of number fields with given quadratic algebras and cohomology</a><br>
-				<b> Manuscripta Mathematica.</b> 176 (2025), 8.</li>
+  <li>with <a href="https://sites.google.com/view/donghyeoklimmath/donghyeok-lim" target="_blank">Donghyeok Lim</a> and <a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire</a>, <a href="Massey_ramification_LMO_4aout2025.pdf" target="_blank">Massey products and unipotent extensions with restricted ramification</a><br>Accepted by <b>Proceedings of the Fields Institute "Workshop on Galois Cohomology and Massey Products: A conference in honour of Jan Minac's 71st birthday".</b></li>
 
-<li><a href="Equivariant, Zassenhaus and lower central filtration(2).pdf"target="_blank">Zassenhaus and Lower central filtrations of pro-p groups considered as modules</a><br>
-				<b>Journal of Algebra.</b> 633 (2023), 172-204.</li>
+  <li><a href="given_algebra_and_cohomology_published_version.pdf" target="_blank">On extensions of number fields with given quadratic algebras and cohomology</a><br><b>Manuscripta Mathematica.</b> 176 (2025), 8.</li>
 
-<li> with <a href="https://members.femto-st.fr/christian-maire/fr"target="_blank">Christian Maire</a>, <a href="hamza_maire_adm_splitting_june1_2020_v2.pdf"target="_blank">A note on assymptotically good extensions in which infinitely many primes split completely</a><br>
-				<b>Archiv der Mathematik.</b> 115 (2020), 523-534. This work was completed during my master thesis under the supervision of Christian Maire.</li>
-				
-			</ul>
+  <li><a href="Equivariant, Zassenhaus and lower central filtration(2).pdf" target="_blank">Zassenhaus and Lower central filtrations of pro-p groups considered as modules</a><br><b>Journal of Algebra.</b> 633 (2023), 172-204.</li>
 
-<h3> Conference coming soon </h3>
-
-	<ul> 
-	<li> January 2027 <a href="https://orhamza.github.io/Conference-group-theory-HIT-2027/" rel="nofollow"target="_blank"><b> Conference in Group theory: Application in Analysis, Geometry and Arithmetic,</b></a> IASM HIT, China.</li> </li>
-	</ul>
-	
-<h3> Some Talks </h3>
-<ul>
-<li> March 2027 <a href="https://www2.math.kyushu-u.ac.jp/~morisita/" rel="nofollow"target="_blank"><b> Workshop: Low dimensional topology and number theory XVIII (Part II), </b></a> Kyushu University, Ito Campus, Japan.</li>	
-<li> January 2027 <a href="https://orhamza.github.io/Conference-group-theory-HIT-2027/" rel="nofollow"target="_blank"><b> Conference Group theory: Applications in analysis, geometry and arithmetic,</b></a> IASM, HIT, China.</li>
-<li> December 2026 <a href="https://www.math.univ-paris13.fr/accueil/equipes/aga/seminaire-de-lequipe-aga/" rel="nofollow"target="_blank"><b> Séminaire de l'équipe AGA,</b></a> Université Sorbonne Paris Nord, France.</li>
-<li> November 2026 <a href="https://math.ube.fr/agenda/oussama-hamza-tba" rel="nofollow"target="_blank"><b> Séminaire Géométrie, Algèbre, Dynamique et Topologie,</b></a> Université Bourgogne Europe, France.</li>
-	<li> October 2026 <a href="https://sites.google.com/unimib.it/algebra-in-bicocca-english/algebra-seminar" rel="nofollow"target="_blank"><b> Al@Bicocca seminars,</b></a> Università Degli Studi di Milano-Bicocca, Italy.</li>
-<li> October 2026 <a href="https://sites.google.com/view/snunt" rel="nofollow"target="_blank"><b> Number Theory Seminar,</b></a> Seoul National University, South Korea.</li>
-<li> October 2026 <b> Number Theory Seminar,</b></a> Korea National University of Education, South Korea.</li>
-
-	<li> August 2026 <a href="https://www.simis.cn/filtrations-on-groups-and-graph-theory-applications-in-galois-theory-and-arithmetic/" rel="nofollow"target="_blank"><b> Seminar,</b></a> Shanghai Institute for Mathematics
-and Interdisciplinary Sciences, China.</li>
-
-<li> February 2026 <a href="https://lmb.univ-fcomte.fr/algebre-et-theorie-des-nombres/seminaire-atdn/" rel="nofollow"target="_blank"><b> Séminaire d'algèbre et de théorie des nombres,</b></a> Laboratoire de mathématiques de Besançon, France. </li>
-
-<li> January 2026 <a href="https://sites.google.com/unimib.it/algebra-in-bicocca-english/algebra-seminar" rel="nofollow"target="_blank"><b> Al@Bicocca seminars,</b></a> Università Degli Studi di Milano-Bicocca, Italy.</li>
-
-<li> January 2026 <a href="https://indico.math.cnrs.fr/category/164/" rel="nofollow"target="_blank"><b> Séminaire d'arithmétique à Lyon,</b></a> UMPA, ENS Lyon, France.</li>
-
-<li> December 2025 <a href="https://www.xjtlu.edu.cn/en/study/departments/school-of-mathematics-and-physics/pure-mathematics" target="blank"><b> Algebra and Topology Seminar,</b></a> Xi'an JiaoTong-Liverpool University, China. </li>
-
-<li> November 2024 <a href="http://sris.xjtu.edu.cn/" rel="nofollow"target="_blank"><b> Silk Road International Autumn Symposium for Distinguished Young
-Scholars,</b></a> Xi'an JiaoTong University, China.</li>
-
-<li> June 2024 <a href="http://www.fields.utoronto.ca/activities/23-24/Galois" rel="nofollow"target="_blank"><b> Workshop on Galois Cohomology and Massey Products : A conference in honour of Jan Minac’s 71st birthday,</b></a> Fields Institute, Ottawa University, Canada. </li>
-
-<li> February 2024 <a href="https://math.uni.lu/nt/" rel="nofollow"target="_blank"><b> Luxembourg Number Theory Seminars,</b></a> Université du Luxembourg, Esch-sur-Alzette, Luxembourg.</li>
-
-<li> February 2024 <a href="https://sites.google.com/view/groupsinmadridseminar/" rel="nofollow"target="_blank"><b> Madrid Group Theory Seminar,</b></a> Institute of Mathematical Sciences, Madrid, Spain.</li>
-
-<li> December 2023 <a href="https://cmssmc.wixsite.com/winter23/" rel="nofollow"target="_blank"><b> CMS Winter meeting : "Number theory by early career researchers",</b></a> Hilton
-Doubletree, Montreal, Canada.</li>
-
-<li> January 2023 <a href="https://www.pims.math.ca/scientific-event/230130-untcsoh" rel="nofollow"target="_blank"><b> Number Theory and Combinatorics Seminar,</b></a> (online) Lethbridge University, Canada.</li>
-
-<li> October 2022 <a href="https://www.magnts.org/" rel="nofollow"targehttps://www.icmat.es/t="_blank"><b> MAGNTS,</b></a> (poster) University of Illinois Chicago, USA.</li>
-
-<li> September 2022 <a href="https://www.math.uwo.ca/graduate/seminar.html" rel="nofollow"target="_blank"><b> Graduate Student Seminar,</b></a> University of Western Ontario, Canada.</li>
-
-<li> June 2022 <a href="https://if-summer2022.sciencesconf.org/" rel="nofollow"target="_blank"><b> Summer school COGENT, </b></a> Institut Fourier, France.</li>
-
-<li> February 2022 <a href="https://mathcal.sci.uwo.ca/V2/index.php?getdate=20220201" rel="nofollow"target="_blank"><b> Algebra Seminar,</b></a> (online) University of Western Ontario, Canada.</li>
-
-<li> February 2022 <a href="https://sites.google.com/site/seminairemathjeunesparis/home" rel="nofollow"target="_blank"><b> Séminaire Mathjeunes,</b></a> Jussieu Paris, France.</li>
-
-<li> June 2021 <a href="https://www-fourier.ujf-grenoble.fr/?q=fr/content/oussama-hamza" rel="nofollow"target="_blank"><b> Séminaire compréhensible,</b></a> Institut Fourier, France.</li>
+  <li>with <a href="https://members.femto-st.fr/christian-maire/fr" target="_blank">Christian Maire</a>, <a href="hamza_maire_adm_splitting_june1_2020_v2.pdf" target="_blank">A note on assymptotically good extensions in which infinitely many primes split completely</a><br><b>Archiv der Mathematik.</b> 115 (2020), 523-534. This work was completed during my master thesis under the supervision of Christian Maire.</li>
 </ul>
 
-<h3> Conferences attended </h3>
+<h3>Conference coming soon</h3>
 <ul>
-<li> October 2026 <b> <a href="https://sites.google.com/view/groupsinmadrid/home" rel="nfollow" target="_blank">Groups in Madrid,</a></b> ICMAT, Spain.</li>
-<li> April 2026 <b> <a href="https://warwick.ac.uk/fac/sci/maths/research/events/2025-2026/golod2026/" rel="nfollow" target="_blank">A Celebration of Golod's Mathematical Legacy,</a></b> University of Warwick, United Kingdom.</li>
-<li> May 2023 <a href="https://www.chairejeanmorlet.com/2023-stevenhagen-anni-1st-semester.html" rel="nofollow"target="_blank"> <b> Arithmetic Statistics: Discovering and proving randomness in Number Theory,</a></b> Conference and Research School, CIRM Luminy, France.</li>
-<li> April 2022 <a href="https://www.femto-st.fr/fr/L-institut/evenements/methodes-arithmetiques-et-geometriques-en-theorie-des-nombres" rel="nofollow"target="_blank"><b> Geometric and Arithmetic Methods in Number Theory,</b></a> Université de Besançon, France.</li>
-<li> September 2022 <a href="https://sites.google.com/view/new-trends-profinite2022/home" rel="nofollow"target="_blank"><b> New Trends around profinite groups,</b></a> Varese (online) Italy.</li>
-<li> September 2021 <a href="http://www.math.uni-duesseldorf.de/~internet/Levico2020/" rel="nofollow"target="_blank"> <b> New Trends around profinite groups,</b></a> Levico Term (online) Italy.</li>
-<li> July-August 2019 <a href="https://tu-dresden.de/mn/math/algebra/forschung/tagungen/galois?set_language=en" rel="nofollow"target="_blank"> <b> 2nd French-German school on Galois theory and Number theory,</a></b> Dresden University, Germany.</li>
-<li> April 2019 <b> <a href="http://www.rnta.eu/5MSRNTA/index.html" rel="nofollow" target="_blank">The 5th mini-symposium of the Roman Number Theory Association,</a></b> Università Roma Tre, Italy.</li>
-<li> April 2019 <b> <a href="https://conferences.cirm-math.fr/1989.html" rel="nfollow" target="_blank">Spring school "Geometric and Analytic Methods for Rational Points",</a></b> CIRM Luminy, France.</li>
+  <li>January 2027 <a href="https://orhamza.github.io/Conference-group-theory-HIT-2027/" rel="nofollow" target="_blank"><b>Conference in Group theory: Application in Analysis, Geometry and Arithmetic,</b></a> IASM HIT, China.</li>
 </ul>
 
-<h3> Education and Positions held </h3>
+<h3>Some Talks</h3>
 <ul>
-	<li> 2025-Now Assistant researcher at the <a href="https://im.hit.edu.cn/en/" target="_blank">Institute for Advanced Studies in Mathematics, HIT,</a> China </li>
-<li> 28<sup>th</sup> June 2024 PhD Defense at <a href="https://www.math.uwo.ca/" target="_blank"> Western University,</a> Canada </li>
-<li> 2020-2024 Teaching Assistant at <a href="https://www.math.uwo.ca/" target="_blank"> Western University,</a> Canada </li>
-<li> 2016-2020 Elève Normalien at the <a href="https://www.ens-lyon.fr/" target="_blank">Ecole Normale Sup&eacute;rieure de Lyon,</a> France </li>
-</ul>  
-
-<h3> Some academic Visits </h3>
-<ul>
-	<li> February 2026 <a href="https://www.manchester.ac.uk/" target="blank"> The University of Manchester,</a> Besançon, France. </li>
-	<li> November 2026 <a href="https://lmb.univ-fcomte.fr/" target="blank"> Université Marie et Louis Pasteur,</a> Besançon, France. </li>
-	<li> November 2026 <a href="https://www.sorbonne-universite.fr/" target="blank"> Sorbonne Universite,</a> Paris, France. </li>
-	<li> October 2026 <a href="https://www.unimib.it/" target="blank"> Università degli studi di Milano-Bicocca,</a> Milan, Italy. </li>
-	<li> October 2026 <a href="https://en.snu.ac.kr/"target="blank"> Seoul National University,</a> Seoul, South Korea. </li>
-	<li> August 2026 <a href="https://www.simis.cn/" target="blank"> Shanghai Institute for Mathematics and Interdisciplinary Sciences,</a> Shanghai, China. </li>
-	<li> July 2026 <a href="https://www.xjtlu.edu.cn/en/study/departments/school-of-mathematics-and-physics/pure-mathematics" target="blank"> Xi'an Jiaotong-Liverpool University,</a> Suzhou, China. </li>
-	<li> February 2026 <a href="https://lmb.univ-fcomte.fr/" target="blank"> Université Marie et Louis Pasteur,</a> Besançon, France. </li>
-	<li> January 2026 <a href="https://www.unimib.it/" target="blank"> Università degli studi di Milano-Bicocca,</a> Milan, Italy. </li>
-<li> December 2025 <a href="https://www.xjtlu.edu.cn/en/study/departments/school-of-mathematics-and-physics/pure-mathematics" target="blank"> Xi'an Jiaotong–Liverpool University,</a> Suzhou, China. </li>
-<li> May 2025 <a href="https://www.knue.ac.kr/eng/index.do" target="blank"> Korea National University of Education,</a> Seoul, South Korea. </li>
-<li> November 2024 <a href="https://im.hit.edu.cn/" rel="nofollow"target="_blank"> Institute for Advanced Studies in Mathematics,</a> Harbin Institute of Technology, China. </li>
-<li> February 2024 <a href="https://www.icmat.es/" target="_blank"> ICMAT,</a> Madrid, Spain. </li>
-</ul>  
-
-<h3> Awards </h3>
-<ul>
-
-<li> 2018 <a href="https://smf.emath.fr/actualites-smf/ceremonie-concours-smf-junior-2018" rel="nofollow"target="_blank"> <b> Concours SMF Junior,</a></b> Prix spécial du Jury, teamed with <a href="https://people.epfl.ch/baptiste.cercle">Baptiste Cerclé</a> and Martin Fatou</li>
+  <li>March 2027 <a href="https://www2.math.kyushu-u.ac.jp/~morisita/" rel="nofollow" target="_blank"><b>Workshop: Low dimensional topology and number theory XVIII (Part II),</b></a> Kyushu University, Ito Campus, Japan.</li>
+  <li>January 2027 <a href="https://orhamza.github.io/Conference-group-theory-HIT-2027/" rel="nofollow" target="_blank"><b>Conference Group theory: Applications in analysis, geometry and arithmetic,</b></a> IASM, HIT, China.</li>
+  <li>December 2026 <a href="https://www.math.univ-paris13.fr/accueil/equipes/aga/seminaire-de-lequipe-aga/" rel="nofollow" target="_blank"><b>Séminaire de l'équipe AGA,</b></a> Université Sorbonne Paris Nord, France.</li>
+  <li>November 2026 <a href="https://math.ube.fr/agenda/oussama-hamza-tba" rel="nofollow" target="_blank"><b>Séminaire Géométrie, Algèbre, Dynamique et Topologie,</b></a> Université Bourgogne Europe, France.</li>
+  <li>October 2026 <a href="https://sites.google.com/unimib.it/algebra-in-bicocca-english/algebra-seminar" rel="nofollow" target="_blank"><b>Al@Bicocca seminars,</b></a> Università Degli Studi di Milano-Bicocca, Italy.</li>
+  <li>October 2026 <a href="https://sites.google.com/view/snunt" rel="nofollow" target="_blank"><b>Number Theory Seminar,</b></a> Seoul National University, South Korea.</li>
+  <li>October 2026 <b>Number Theory Seminar,</b> Korea National University of Education, South Korea.</li>
+  <li>August 2026 <a href="https://www.simis.cn/filtrations-on-groups-and-graph-theory-applications-in-galois-theory-and-arithmetic/" rel="nofollow" target="_blank"><b>Seminar,</b></a> Shanghai Institute for Mathematics and Interdisciplinary Sciences, China.</li>
+  <li>February 2026 <a href="https://lmb.univ-fcomte.fr/algebre-et-theorie-des-nombres/seminaire-atdn/" rel="nofollow" target="_blank"><b>Séminaire d'algèbre et de théorie des nombres,</b></a> Laboratoire de mathématiques de Besançon, France.</li>
+  <li>January 2026 <a href="https://sites.google.com/unimib.it/algebra-in-bicocca-english/algebra-seminar" rel="nofollow" target="_blank"><b>Al@Bicocca seminars,</b></a> Università Degli Studi di Milano-Bicocca, Italy.</li>
+  <li>January 2026 <a href="https://indico.math.cnrs.fr/category/164/" rel="nofollow" target="_blank"><b>Séminaire d'arithmétique à Lyon,</b></a> UMPA, ENS Lyon, France.</li>
+  <li>December 2025 <a href="https://www.xjtlu.edu.cn/en/study/departments/school-of-mathematics-and-physics/pure-mathematics" target="_blank"><b>Algebra and Topology Seminar,</b></a> Xi'an JiaoTong-Liverpool University, China.</li>
+  <li>November 2024 <a href="http://sris.xjtu.edu.cn/" rel="nofollow" target="_blank"><b>Silk Road International Autumn Symposium for Distinguished Young Scholars,</b></a> Xi'an JiaoTong University, China.</li>
+  <li>June 2024 <a href="http://www.fields.utoronto.ca/activities/23-24/Galois" rel="nofollow" target="_blank"><b>Workshop on Galois Cohomology and Massey Products: A conference in honour of Jan Minac's 71st birthday,</b></a> Fields Institute, Ottawa University, Canada.</li>
+  <li>February 2024 <a href="https://math.uni.lu/nt/" rel="nofollow" target="_blank"><b>Luxembourg Number Theory Seminars,</b></a> Université du Luxembourg, Esch-sur-Alzette, Luxembourg.</li>
+  <li>February 2024 <a href="https://sites.google.com/view/groupsinmadridseminar/" rel="nofollow" target="_blank"><b>Madrid Group Theory Seminar,</b></a> Institute of Mathematical Sciences, Madrid, Spain.</li>
+  <li>December 2023 <a href="https://cmssmc.wixsite.com/winter23/" rel="nofollow" target="_blank"><b>CMS Winter meeting: "Number theory by early career researchers",</b></a> Hilton Doubletree, Montreal, Canada.</li>
+  <li>January 2023 <a href="https://www.pims.math.ca/scientific-event/230130-untcsoh" rel="nofollow" target="_blank"><b>Number Theory and Combinatorics Seminar,</b></a> (online) Lethbridge University, Canada.</li>
+  <li>October 2022 <a href="https://www.magnts.org/" rel="nofollow" target="_blank"><b>MAGNTS,</b></a> (poster) University of Illinois Chicago, USA.</li>
+  <li>September 2022 <a href="https://www.math.uwo.ca/graduate/seminar.html" rel="nofollow" target="_blank"><b>Graduate Student Seminar,</b></a> University of Western Ontario, Canada.</li>
+  <li>June 2022 <a href="https://if-summer2022.sciencesconf.org/" rel="nofollow" target="_blank"><b>Summer school COGENT,</b></a> Institut Fourier, France.</li>
+  <li>February 2022 <a href="https://mathcal.sci.uwo.ca/V2/index.php?getdate=20220201" rel="nofollow" target="_blank"><b>Algebra Seminar,</b></a> (online) University of Western Ontario, Canada.</li>
+  <li>February 2022 <a href="https://sites.google.com/site/seminairemathjeunesparis/home" rel="nofollow" target="_blank"><b>Séminaire Mathjeunes,</b></a> Jussieu Paris, France.</li>
+  <li>June 2021 <a href="https://www-fourier.ujf-grenoble.fr/?q=fr/content/oussama-hamza" rel="nofollow" target="_blank"><b>Séminaire compréhensible,</b></a> Institut Fourier, France.</li>
 </ul>
 
-<h5> Last update: 21<sup>st</sup> of December 2026 </h5>
-<br> </br>
+<h3>Conferences attended</h3>
+<ul>
+  <li>October 2026 <b><a href="https://sites.google.com/view/groupsinmadrid/home" rel="nofollow" target="_blank">Groups in Madrid,</a></b> ICMAT, Spain.</li>
+  <li>April 2026 <b><a href="https://warwick.ac.uk/fac/sci/maths/research/events/2025-2026/golod2026/" rel="nofollow" target="_blank">A Celebration of Golod's Mathematical Legacy,</a></b> University of Warwick, United Kingdom.</li>
+  <li>May 2023 <a href="https://www.chairejeanmorlet.com/2023-stevenhagen-anni-1st-semester.html" rel="nofollow" target="_blank"><b>Arithmetic Statistics: Discovering and proving randomness in Number Theory,</b></a> Conference and Research School, CIRM Luminy, France.</li>
+  <li>April 2022 <a href="https://www.femto-st.fr/fr/L-institut/evenements/methodes-arithmetiques-et-geometriques-en-theorie-des-nombres" rel="nofollow" target="_blank"><b>Geometric and Arithmetic Methods in Number Theory,</b></a> Université de Besançon, France.</li>
+  <li>September 2022 <a href="https://sites.google.com/view/new-trends-profinite2022/home" rel="nofollow" target="_blank"><b>New Trends around profinite groups,</b></a> Varese (online) Italy.</li>
+  <li>September 2021 <a href="http://www.math.uni-duesseldorf.de/~internet/Levico2020/" rel="nofollow" target="_blank"><b>New Trends around profinite groups,</b></a> Levico Term (online) Italy.</li>
+  <li>July-August 2019 <a href="https://tu-dresden.de/mn/math/algebra/forschung/tagungen/galois?set_language=en" rel="nofollow" target="_blank"><b>2nd French-German school on Galois theory and Number theory,</b></a> Dresden University, Germany.</li>
+  <li>April 2019 <b><a href="http://www.rnta.eu/5MSRNTA/index.html" rel="nofollow" target="_blank">The 5th mini-symposium of the Roman Number Theory Association,</a></b> Università Roma Tre, Italy.</li>
+  <li>April 2019 <b><a href="https://conferences.cirm-math.fr/1989.html" rel="nofollow" target="_blank">Spring school "Geometric and Analytic Methods for Rational Points",</a></b> CIRM Luminy, France.</li>
+</ul>
+
+<h3>Education and Positions held</h3>
+<ul>
+  <li>2025-Now Assistant researcher at the <a href="https://im.hit.edu.cn/en/" target="_blank">Institute for Advanced Studies in Mathematics, HIT,</a> China</li>
+  <li>28<sup>th</sup> June 2024 PhD Defense at <a href="https://www.math.uwo.ca/" target="_blank">Western University,</a> Canada</li>
+  <li>2020-2024 Teaching Assistant at <a href="https://www.math.uwo.ca/" target="_blank">Western University,</a> Canada</li>
+  <li>2016-2020 Elève Normalien at the <a href="https://www.ens-lyon.fr/" target="_blank">Ecole Normale Sup&eacute;rieure de Lyon,</a> France</li>
+</ul>
+
+<h3>Some academic Visits</h3>
+<ul>
+  <li>February 2026 <a href="https://www.manchester.ac.uk/" target="_blank">The University of Manchester,</a> Besançon, France.</li>
+  <li>November 2026 <a href="https://lmb.univ-fcomte.fr/" target="_blank">Université Marie et Louis Pasteur,</a> Besançon, France.</li>
+  <li>November 2026 <a href="https://www.sorbonne-universite.fr/" target="_blank">Sorbonne Universite,</a> Paris, France.</li>
+  <li>October 2026 <a href="https://www.unimib.it/" target="_blank">Università degli studi di Milano-Bicocca,</a> Milan, Italy.</li>
+  <li>October 2026 <a href="https://en.snu.ac.kr/" target="_blank">Seoul National University,</a> Seoul, South Korea.</li>
+  <li>August 2026 <a href="https://www.simis.cn/" target="_blank">Shanghai Institute for Mathematics and Interdisciplinary Sciences,</a> Shanghai, China.</li>
+  <li>July 2026 <a href="https://www.xjtlu.edu.cn/en/study/departments/school-of-mathematics-and-physics/pure-mathematics" target="_blank">Xi'an Jiaotong-Liverpool University,</a> Suzhou, China.</li>
+  <li>February 2026 <a href="https://lmb.univ-fcomte.fr/" target="_blank">Université Marie et Louis Pasteur,</a> Besançon, France.</li>
+  <li>January 2026 <a href="https://www.unimib.it/" target="_blank">Università degli studi di Milano-Bicocca,</a> Milan, Italy.</li>
+  <li>December 2025 <a href="https://www.xjtlu.edu.cn/en/study/departments/school-of-mathematics-and-physics/pure-mathematics" target="_blank">Xi'an Jiaotong–Liverpool University,</a> Suzhou, China.</li>
+  <li>May 2025 <a href="https://www.knue.ac.kr/eng/index.do" target="_blank">Korea National University of Education,</a> Seoul, South Korea.</li>
+  <li>November 2024 <a href="https://im.hit.edu.cn/" rel="nofollow" target="_blank">Institute for Advanced Studies in Mathematics,</a> Harbin Institute of Technology, China.</li>
+  <li>February 2024 <a href="https://www.icmat.es/" target="_blank">ICMAT,</a> Madrid, Spain.</li>
+</ul>
+
+<h3>Awards</h3>
+<ul>
+  <li>2018 <a href="https://smf.emath.fr/actualites-smf/ceremonie-concours-smf-junior-2018" rel="nofollow" target="_blank"><b>Concours SMF Junior,</b></a> Prix spécial du Jury, teamed with <a href="https://people.epfl.ch/baptiste.cercle">Baptiste Cerclé</a> and Martin Fatou</li>
+</ul>
+
+<h5>Last update: 22<sup>nd</sup> of December 2026</h5>
 
 </body>
 </html>
